@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5c0004/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0004/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上玄靈北斗本命長生妙經
+  date: '2015-08-29 00:16:33.771008'
+  source:
+    repository: kanripo
+    path: KR5c0004
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0004_000-ZTDZ.yaml, hash: 'sha256:0baf63990df0feeb9526c2fe9be46cda4740b751d3f774d5fb4cce95a83489ac'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0004_000-ZTDZ.markers.yaml, hash: 'sha256:ff7b31918593c9174de7fa52a40ee7bc7631d85a7e0036d503ce301f50522b0a'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0004_SJB_000-110349a
+    span:
+    - body
+    - 0
+    - 548
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:8e925abba30d4520034ad20794ebb6e42e4dc550866afd65ab95b30db2669d59
